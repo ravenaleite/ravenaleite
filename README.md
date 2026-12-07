@@ -23,6 +23,7 @@ Curso Análise e Desenvolvimento de Sistemas na Anhanguera, com conclusão previ
 
 | Projeto | O que tem | Links |
 |---|---|---|
+| **Movie Theater** | Filmes e séries com onde assistir no Brasil, lista e Match a dois. PWA instalável, avisos no celular e versão para Windows. | [Código](https://github.com/ravenaleite/movie-theater) · [No ar](https://movie-theater-ravena.netlify.app) |
 | **Rastreador de candidaturas** | Login, quadro Kanban arrastável e métricas. Isolamento por usuário no banco, 51 testes e CI. | [Código](https://github.com/ravenaleite/rastreador-candidaturas) · [No ar](https://rastreador-candidaturas.vercel.app) |
 | **TS Transportes** | Transportadora real de Salgueiro. Lighthouse de 81 para 97, LCP de 4,2s para 2,3s. | [Código](https://github.com/ravenaleite/ts-transportes) · [No ar](https://ts-transportes.vercel.app) |
 
@@ -38,8 +39,9 @@ Negócios fictícios, criados para mostrar estilos diferentes de layout.
 
 ## Stack
 
-- **Frontend:** TypeScript, React, Next.js, HTML, CSS
-- **Backend e dados:** Supabase (Postgres, Auth, Row Level Security)
+- **Frontend:** TypeScript, React, Next.js, Vite, HTML, CSS
+- **Dados e autenticação:** Supabase (Postgres, Auth, Row Level Security)
+- **Apps:** PWA (instalável, com notificações), Electron (Windows)
 - **Testes e CI:** Vitest, GitHub Actions
 - **Deploy:** Vercel, Netlify
 - **Ferramentas:** Git, GitHub, VS Code
